@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Gravity Logistics — Starter</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        background: #081721;
+        color: #e7eef3;
+        font:
+          15px/1.45 system-ui,
+          sans-serif;
+        margin: 20px auto;
+        max-width: 1120px;
+        width: 94%;
+      }
+      h1 {
+        font-size: clamp(21px, 3vw, 32px);
+        margin-bottom: 4px;
+      }
+      p {
+        margin-top: 0;
+        color: #b5cbd2;
+      }
+      .view {
+        aspect-ratio: 1.83;
+        max-height: 61vh;
+        border: 1px solid #496170;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      canvas {
+        width: 100% !important;
+        height: 100% !important;
+        display: block;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin: 15px 0;
+      }
+      button {
+        min-height: 44px;
+        padding: 10px 14px;
+        background: #e5ac75;
+        border: 0;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: 700;
+        color: #102331;
+      }
+      small {
+        color: #b5cbd2;
+      }
+      #title {
+        margin-right: auto;
+      }
+      @media (max-width: 550px) {
+        #title {
+          flex-basis: 100%;
+        }
+        button {
+          flex: 1;
+        }
+        body {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Gravity Logistics — Starter</h1>
+    <p>Static geometry only. Blue indicates a spring, pink a brake and green the receiver.</p>
+    <div class="view"><canvas id="scene" aria-label="Unsolved layout"></canvas></div>
+    <nav>
+      <strong id="title" aria-live="polite"></strong>
+      <button id="prev">Previous layout</button><button id="next">Next layout</button>
+    </nav>
+    <small
+      >TODO · Implement angle selection, motion, scan detection, delivery, reset and tests. See
+      REQUIREMENTS.md.</small
+    >
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,165 @@
+Running [root] npm --version
+11.21.3
+[root] npm --version -> docs/npm-version.txt | exit 0
+Running [root] npm ci
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 18 packages in 4s
+[root] npm ci -> docs/reference-install.txt | exit 0
+playcanvas 2.25.0
+vite 8.4.6
+playwright-core 1.66.1
+Running [root] npm test
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> gravity-logistics@1.0.0 test
+> node --test tests/physics.test.js
+
+Bay 1 scans 3 landing 5.177 seconds 3.642
+Bay 1 64 routes {"MISSED RECEIVER":45,"TIMEOUT":16,"CARGO DELIVERED":3}
+Bay 2 scans 3 landing -5.292 seconds 5.250
+Bay 2 64 routes {"MISSED RECEIVER":42,"TIMEOUT":20,"CARGO DELIVERED":2}
+Bay 3 scans 3 landing 8.229 seconds 3.367
+Bay 3 64 routes {"TIMEOUT":16,"MISSED RECEIVER":45,"OUT OF BOUNDS":1,"CARGO DELIVERED":2}
+Bay 4 scans 4 landing 6.169 seconds 4.492
+Bay 4 256 routes {"MISSED RECEIVER":189,"TIMEOUT":64,"CARGO DELIVERED":2,"MISSING RAIL SCAN":1}
+✔ Bay 1 deterministic route touches all rails and enters receiver (7.263709ms)
+✔ Bay 1 flat rails time out and fresh runs are clean (1.575483ms)
+✔ Bay 1 entire preset space has clear spawns, valid scans and multiple solutions (7.300464ms)
+✔ Bay 2 deterministic route touches all rails and enters receiver (2.04867ms)
+✔ Bay 2 flat rails time out and fresh runs are clean (1.515895ms)
+✔ Bay 2 entire preset space has clear spawns, valid scans and multiple solutions (8.745193ms)
+✔ Bay 3 deterministic route touches all rails and enters receiver (0.974365ms)
+✔ Bay 3 flat rails time out and fresh runs are clean (1.275004ms)
+✔ Bay 3 entire preset space has clear spawns, valid scans and multiple solutions (6.935118ms)
+✔ Bay 4 deterministic route touches all rails and enters receiver (0.887676ms)
+✔ Bay 4 flat rails time out and fresh runs are clean (0.415671ms)
+✔ Bay 4 entire preset space has clear spawns, valid scans and multiple solutions (17.390774ms)
+✔ Actual missing-scan route enters the hatch but cannot clear bay 4 (0.311044ms)
+✔ Ball accelerates under gravity and a run snapshots the presets (0.158798ms)
+✔ Off-centre lever rotates around asymmetric pivot with constant length (0.160109ms)
+✔ Exactly 1680 steps to timeout. Terminal states and trails freeze (0.878983ms)
+✔ Finite contact uses the crossing point, ignores entry from below and permits flight (0.350253ms)
+✔ Receiver uses interpolated crossing and rejects rim overlap on either side (0.165107ms)
+✔ Brake dissipates tangential speed, never supplies propulsion (0.29448ms)
+✔ Spring delivers one normal impulse per run, even after recontact (0.358696ms)
+✔ Special rails change the result of the documented routes (3.351927ms)
+✔ Out-of-bounds and near-miss paths are distinct terminal failures (0.82338ms)
+✔ Starter and reference use identical exercise geometry (0.214581ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 184.986071
+[root] npm test -> docs/physics-test.txt | exit 0
+Running [root] npm run build
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> gravity-logistics@1.0.0 build
+> vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 1436 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     3.92 kB │ gzip:   1.57 kB
+dist/assets/index-NuVaYuk2.css      8.92 kB │ gzip:   2.86 kB
+dist/assets/index-BybsDmtl.js   2,110.30 kB │ gzip: 542.89 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 542ms
+[root] npm run build -> docs/build.txt | exit 0
+Running [tools/chromium] npm ci
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 2 packages in 1s
+[tools/chromium] npm ci -> docs/linux-browser-install.txt | exit 0
+Browser tests use @sparticuz/chromium 158.0.1 via executablePath(), CHROMIUM_PATH=<temporary binary>, XDG_CACHE_HOME=<temporary cache>, CHROMIUM_SINGLE_PROCESS=1
+Running [starter] npm ci
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 18 packages in 3s
+[starter] npm ci -> docs/starter-install.txt | exit 0
+Running [starter] npm run build
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> gravity-logistics@1.0.0 build
+> vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 1434 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                    1.61 kB │ gzip:   0.94 kB
+dist/assets/index-D4YaOMN3.js  2,100.15 kB │ gzip: 538.35 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 540ms
+[starter] npm run build -> docs/starter-build.txt | exit 0
+Running [starter] npm run test:browser
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> gravity-logistics@1.0.0 test:browser
+> node layouts.mjs
+
+Starter preview http://127.0.0.1:4189/ Node v24.24.0 Chromium 158.0.8127.0
+Layout 01 / Loading dock displayed 3 rail inputs
+Layout 02 / Counterflow displayed 3 rail inputs
+Layout 03 / Long span displayed 3 rail inputs
+Layout 04 / Precision bay displayed 4 rail inputs
+Four distinct canvas images. Next and Previous wrap. No page, console or request errors.
+[starter] npm run test:browser -> docs/starter-browser-test.txt | exit 0
+Running [root] npm run test:dev
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> gravity-logistics@1.0.0 test:dev
+> node tests/dev.mjs
+
+Vite dev http://127.0.0.1:4185/ Chromium 158.0.8127.0
+Dev entry ready, rail click, Space after angle selection, first scan and R reset passed. No console/page errors.
+[root] npm run test:dev -> docs/dev-test.txt | exit 0
+Running [root] npm run test:browser
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> gravity-logistics@1.0.0 test:browser
+> node tests/browser.mjs
+
+Reference preview http://127.0.0.1:4186/ Node v24.24.0
+Desktop 1280x900 Chromium 158.0.8127.0
+Keyboard 1 changed rendered canvas. Space, in-flight lock and R verified.
+Bay 01 / Loading dock 0,0,0 TIMEOUT | 14 s elapsed. Try tilting rail 1 downhill to keep rolling. 14.00s
+Bay 01 / Loading dock -28,0,0 MISSED RECEIVER | 0.18 m too far right. Adjust the last rail or entry speed. 4.56s
+Reset clears speed, clock and scans, preserves presets and trajectory.
+Bay 1 -28,0,-38 DELIVERED 3.64s scans 3 / 3
+Bay 2 18,20,0 DELIVERED 5.25s scans 3 / 3
+Bay 03 / Long span -16,-27,0 OUT OF BOUNDS | Exited the right boundary. Reduce exit speed. 4.32s
+Bay 3 -30,-13,-39 DELIVERED 3.37s scans 3 / 3
+Bay 04 / Precision bay -35,-17,-15,-36 MISSING RAIL SCAN | Inside the hatch, but rail 4 was skipped. Catch it before landing. 3.16s
+Bay 4 -35,-17,-32,20 DELIVERED 4.49s scans 4 / 4
+Desktop 1280x900 MISSION COMPLETE, new mission, canvas and labels fit, no console/page/request errors.
+Touch 390x844 DPR2 Chromium 158.0.8127.0
+Responsive canvas checked at 320x700, 844x390 and back to 390x844. Touch targets >=44 CSS px.
+Bay 01 / Loading dock -28,0,0 MISSED RECEIVER | 0.18 m too far right. Adjust the last rail or entry speed. 4.56s
+Reset clears speed, clock and scans, preserves presets and trajectory.
+Bay 1 -28,0,-38 DELIVERED 3.64s scans 3 / 3
+Bay 2 18,20,0 DELIVERED 5.25s scans 3 / 3
+Bay 3 -30,-13,-39 DELIVERED 3.37s scans 3 / 3
+Bay 4 -35,-17,-32,20 DELIVERED 4.49s scans 4 / 4
+Touch 390x844 DPR2 MISSION COMPLETE, new mission, canvas and labels fit, no console/page/request errors.
+[root] npm run test:browser -> docs/browser-test.txt | exit 0
+All subprocesses passed.
+
+Independent clean archive verification: all 82 pre-release listed files matched; removed both generated dist directories, ran node tools/verify.mjs --linux-browser in a fresh unpacked directory, all subprocesses exited 0.

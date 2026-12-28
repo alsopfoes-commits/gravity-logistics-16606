@@ -1,0 +1,11 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> gravity-logistics@1.0.0 test:browser
+> node layouts.mjs
+
+Starter preview http://127.0.0.1:4189/ Node v24.24.0 Chromium 158.0.8127.0
+Layout 01 / Loading dock displayed 3 rail inputs
+Layout 02 / Counterflow displayed 3 rail inputs
+Layout 03 / Long span displayed 3 rail inputs
+Layout 04 / Precision bay displayed 4 rail inputs
+Four distinct canvas images. Next and Previous wrap. No page, console or request errors.

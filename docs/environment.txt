@@ -1,0 +1,21 @@
+node tools/verify.mjs --linux-browser
+linux x64
+Node v24.24.0
+npm_config_audit=false npm_config_fund=false npm_config_update_notifier=false
+starter = standalone copy in a fresh temporary directory without parent node_modules
+Child stdout and stderr combined verbatim in docs/*.txt. Working directories are logical names.
+[root] npm --version -> docs/npm-version.txt | exit 0
+[root] npm ci -> docs/reference-install.txt | exit 0
+playcanvas 2.25.0
+vite 8.4.6
+playwright-core 1.66.1
+[root] npm test -> docs/physics-test.txt | exit 0
+[root] npm run build -> docs/build.txt | exit 0
+[tools/chromium] npm ci -> docs/linux-browser-install.txt | exit 0
+Browser tests use @sparticuz/chromium 158.0.1 via executablePath(), CHROMIUM_PATH=<temporary binary>, XDG_CACHE_HOME=<temporary cache>, CHROMIUM_SINGLE_PROCESS=1
+[starter] npm ci -> docs/starter-install.txt | exit 0
+[starter] npm run build -> docs/starter-build.txt | exit 0
+[starter] npm run test:browser -> docs/starter-browser-test.txt | exit 0
+[root] npm run test:dev -> docs/dev-test.txt | exit 0
+[root] npm run test:browser -> docs/browser-test.txt | exit 0
+All subprocesses passed.

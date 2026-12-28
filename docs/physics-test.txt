@@ -1,0 +1,44 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> gravity-logistics@1.0.0 test
+> node --test tests/physics.test.js
+
+Bay 1 scans 3 landing 5.177 seconds 3.642
+Bay 1 64 routes {"MISSED RECEIVER":45,"TIMEOUT":16,"CARGO DELIVERED":3}
+Bay 2 scans 3 landing -5.292 seconds 5.250
+Bay 2 64 routes {"MISSED RECEIVER":42,"TIMEOUT":20,"CARGO DELIVERED":2}
+Bay 3 scans 3 landing 8.229 seconds 3.367
+Bay 3 64 routes {"TIMEOUT":16,"MISSED RECEIVER":45,"OUT OF BOUNDS":1,"CARGO DELIVERED":2}
+Bay 4 scans 4 landing 6.169 seconds 4.492
+Bay 4 256 routes {"MISSED RECEIVER":189,"TIMEOUT":64,"CARGO DELIVERED":2,"MISSING RAIL SCAN":1}
+✔ Bay 1 deterministic route touches all rails and enters receiver (6.134123ms)
+✔ Bay 1 flat rails time out and fresh runs are clean (1.03639ms)
+✔ Bay 1 entire preset space has clear spawns, valid scans and multiple solutions (6.444338ms)
+✔ Bay 2 deterministic route touches all rails and enters receiver (1.198192ms)
+✔ Bay 2 flat rails time out and fresh runs are clean (0.299908ms)
+✔ Bay 2 entire preset space has clear spawns, valid scans and multiple solutions (6.101474ms)
+✔ Bay 3 deterministic route touches all rails and enters receiver (0.926806ms)
+✔ Bay 3 flat rails time out and fresh runs are clean (1.940091ms)
+✔ Bay 3 entire preset space has clear spawns, valid scans and multiple solutions (5.623596ms)
+✔ Bay 4 deterministic route touches all rails and enters receiver (0.515491ms)
+✔ Bay 4 flat rails time out and fresh runs are clean (0.225166ms)
+✔ Bay 4 entire preset space has clear spawns, valid scans and multiple solutions (14.899854ms)
+✔ Actual missing-scan route enters the hatch but cannot clear bay 4 (0.301671ms)
+✔ Ball accelerates under gravity and a run snapshots the presets (0.136824ms)
+✔ Off-centre lever rotates around asymmetric pivot with constant length (0.161912ms)
+✔ Exactly 1680 steps to timeout. Terminal states and trails freeze (1.235057ms)
+✔ Finite contact uses the crossing point, ignores entry from below and permits flight (0.231977ms)
+✔ Receiver uses interpolated crossing and rejects rim overlap on either side (0.248712ms)
+✔ Brake dissipates tangential speed, never supplies propulsion (0.312958ms)
+✔ Spring delivers one normal impulse per run, even after recontact (0.202533ms)
+✔ Special rails change the result of the documented routes (2.351736ms)
+✔ Out-of-bounds and near-miss paths are distinct terminal failures (0.666857ms)
+✔ Starter and reference use identical exercise geometry (0.138196ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 162.740138

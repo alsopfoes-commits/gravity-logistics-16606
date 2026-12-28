@@ -1,0 +1,27 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> gravity-logistics@1.0.0 test:browser
+> node tests/browser.mjs
+
+Reference preview http://127.0.0.1:4186/ Node v24.24.0
+Desktop 1280x900 Chromium 158.0.8127.0
+Keyboard 1 changed rendered canvas. Space, in-flight lock and R verified.
+Bay 01 / Loading dock 0,0,0 TIMEOUT | 14 s elapsed. Try tilting rail 1 downhill to keep rolling. 14.00s
+Bay 01 / Loading dock -28,0,0 MISSED RECEIVER | 0.18 m too far right. Adjust the last rail or entry speed. 4.56s
+Reset clears speed, clock and scans, preserves presets and trajectory.
+Bay 1 -28,0,-38 DELIVERED 3.64s scans 3 / 3
+Bay 2 18,20,0 DELIVERED 5.25s scans 3 / 3
+Bay 03 / Long span -16,-27,0 OUT OF BOUNDS | Exited the right boundary. Reduce exit speed. 4.32s
+Bay 3 -30,-13,-39 DELIVERED 3.37s scans 3 / 3
+Bay 04 / Precision bay -35,-17,-15,-36 MISSING RAIL SCAN | Inside the hatch, but rail 4 was skipped. Catch it before landing. 3.16s
+Bay 4 -35,-17,-32,20 DELIVERED 4.49s scans 4 / 4
+Desktop 1280x900 MISSION COMPLETE, new mission, canvas and labels fit, no console/page/request errors.
+Touch 390x844 DPR2 Chromium 158.0.8127.0
+Responsive canvas checked at 320x700, 844x390 and back to 390x844. Touch targets >=44 CSS px.
+Bay 01 / Loading dock -28,0,0 MISSED RECEIVER | 0.18 m too far right. Adjust the last rail or entry speed. 4.56s
+Reset clears speed, clock and scans, preserves presets and trajectory.
+Bay 1 -28,0,-38 DELIVERED 3.64s scans 3 / 3
+Bay 2 18,20,0 DELIVERED 5.25s scans 3 / 3
+Bay 3 -30,-13,-39 DELIVERED 3.37s scans 3 / 3
+Bay 4 -35,-17,-32,20 DELIVERED 4.49s scans 4 / 4
+Touch 390x844 DPR2 MISSION COMPLETE, new mission, canvas and labels fit, no console/page/request errors.

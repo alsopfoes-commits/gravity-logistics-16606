@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07141e" />
+    <link rel="icon" href="data:," />
+    <title>Gravity Logistics | Orbital Cargo Lab</title>
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <svg
+          viewBox="0 0 40 40"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-linejoin="round"
+          stroke-width="2.8"
+        >
+          <path d="M5 11 20 3 35 11V28L20 37 5 28ZM5 11 20 20 35 11M20 20V37M13 7 28 16V23" />
+          <path stroke-width="2" d="m10 23 5 3m-5 1 5 3" />
+        </svg>
+        <div><strong>GRAVITY LOGISTICS</strong><small>ORBITAL CARGO LAB</small></div>
+      </div>
+      <div id="progress" aria-label="Bay progress"></div>
+      <div class="score"><span>DELIVERED</span><strong id="delivered">0 / 4</strong></div>
+    </header>
+    <main>
+      <section class="intro">
+        <h1 id="levelTitle"></h1>
+        <p id="subtitle"></p>
+      </section>
+      <div class="layout">
+        <section class="board" aria-label="3D physics simulation">
+          <div class="board-top">
+            <span id="stateTag">LOADING</span>
+            <span>Scan every rail. Land in the green receiver.</span>
+          </div>
+          <div class="viewport">
+            <canvas id="scene" aria-label="Side view of cargo, rails and receiver"></canvas>
+            <svg id="paths" aria-hidden="true">
+              <polyline id="previous"></polyline>
+              <polyline id="current"></polyline>
+            </svg>
+            <div id="labels"></div>
+          </div>
+          <div class="telemetry">
+            <div><span>TIME</span><strong id="time">0.00s</strong></div>
+            <div><span id="speedLabel">SPEED</span><strong id="velocity">0.0 m/s</strong></div>
+            <div><span>SCANS</span><strong id="scans">0 / 3</strong></div>
+            <div><span>TRIES</span><strong id="tries">0</strong></div>
+          </div>
+        </section>
+        <aside class="console">
+          <div class="head">
+            <h2>Rail angles</h2>
+            <span class="keynote">KEYS <kbd>1–4</kbd></span>
+          </div>
+          <div id="controls"></div>
+          <details>
+            <summary>How to play</summary>
+            <p>
+              Choose a slope per rail. Positive angles slope down to the left, negative angles to the
+              right. Gravity drives the capsule after release. A green rail has registered a scan.
+            </p>
+            <p>
+              Blue springs fire once per run. Pink brake strips slow rolling cargo. After a reset the
+              dashed line shows the last path. Compare it with your next attempt.
+            </p>
+            <p>
+              Press 1–4 to cycle angles, Space to release, R to reset. Use Tab and Enter to activate a
+              focused button. The 14-second simulation limit starts on release.
+            </p>
+          </details>
+        </aside>
+        <section class="feedback" aria-label="Run controls">
+          <div class="result" id="result" role="status" aria-live="polite"></div>
+          <div class="actions">
+            <button id="reset" disabled>↻ RESET RUN</button>
+            <button class="go" id="launch" disabled>RELEASE CARGO</button>
+            <button class="go" id="next" hidden>NEXT BAY →</button>
+            <button class="go" id="restart" hidden>↻ NEW MISSION</button>
+          </div>
+        </section>
+      </div>
+      <footer>
+        <span>PLAYCANVAS 3D · 120 HZ</span
+        ><span><kbd>SPACE</kbd> Release &nbsp; <kbd>R</kbd> Reset</span>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
